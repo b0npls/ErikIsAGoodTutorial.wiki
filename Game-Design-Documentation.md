@@ -3,6 +3,8 @@ Project Description:
 
 Characters:
 * more than 1
+Tree that attacks with roots
+
 
 Story:
 * Andy and Erik and b0n want to make a games about trees fighting.
@@ -18,6 +20,9 @@ Game-Play:
 3. Character abilities:
 * Jumping, 
 * attacking
+
+Art:
+Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun.
 
 Other Ideas:
 * SSB knock out style
