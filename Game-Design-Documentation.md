@@ -27,8 +27,10 @@ Fruity tree
 
 3. Character abilities:
 * Jumping, 
-* attacking
-1. 4 different attacks
+* Attacking - At least 4 different attacks/moves per character
+
+4. Structure:
+* Players select from list of characters. Requires 2 players. 
 
 **Art**:
 Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun.
