@@ -2,10 +2,10 @@
 * Simple Fighting game to practice working on a game together.
 
 **Characters**:
-* 6 Characters
-2 from Erik
-2 from Andy
-2 from b0n
+* 6 Characters:
+2 from Erik,
+2 from Andy,
+2 from b0n,
 
 Vague ideas:
 Tree that attacks with roots
