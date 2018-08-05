@@ -2,7 +2,12 @@
 * Simple Fighting game to practice working on a game together.
 
 **Characters**:
-* more than 1
+* 6 Characters
+2 from Erik
+2 from Andy
+2 from b0n
+
+Vague ideas:
 Tree that attacks with roots
 Tree that attacks with branches
 Warcraft tree lol (eat other trees tree)
@@ -23,6 +28,7 @@ Fruity tree
 3. Character abilities:
 * Jumping, 
 * attacking
+1. 4 different attacks
 
 **Art**:
 Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun.
