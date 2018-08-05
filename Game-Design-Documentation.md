@@ -36,6 +36,7 @@ Fruity tree
 Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun.
 
 **Other Ideas**:
+* Different Stages (such as not just a flat floor)
 * SSB knock out style
 * AI oppoents
 * Combo's / complex moves
