@@ -13,6 +13,8 @@ Tree that attacks with branches
 Warcraft tree lol (eat other trees tree)
 Kirby tree (breath attack tree)
 Fruity tree
+Sudowoodo Tree
+Spooky Tree
 
 **Story**:
 * Andy and Erik and b0n want to make a games about trees fighting.
@@ -31,9 +33,16 @@ Fruity tree
 
 4. Structure:
 * Players select from list of characters. Requires 2 players. 
+* Can select two of the same character.
+* After one player is defeated, the option should be presented to play again.
 
 **Art**:
-Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun.
+Pulled from various things. This is not for resell, so we don't care if it is consistent or whatever. This is for practice/fun. Feel free to use your own art for fun though.
+1. Background:
+* Stage backgrounds can be single images
+2. Sprites:
+* Sprite Sheet
+* Bone Based
 
 **Other Ideas**:
 * Different Stages (such as not just a flat floor)
