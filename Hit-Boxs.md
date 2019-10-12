@@ -1,5 +1,5 @@
 I believe we agreed on three different "colliders". 
-* Character box - Deteremines locatoin of character. This box does not need to be large.
+* Character box - Determines location of character. This box does not need to be large.
 * Take Damage box - Determines a spot that can take damage from enemy attacks. This will likely be the largest of the boxes.
 * Give Damage box - This is for attacks the character is using. Should probably be the smallest and only active during attacks.
 
